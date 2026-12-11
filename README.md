@@ -121,11 +121,11 @@ Junior software developer graduating from **Arba Minch University** 🎓 with a 
 
 ### 🎓 Certifications & Training
 
-- Ethical Hacking & Vulnerability Remediation (Hack & Fix) — Cybersecurity Career Starter Certification
+- Ethical Hacking & Vulnerability Remediation (Hack & Fix) 
 - API Penetration Testing — APIsec University
-- Codeliber JavaScript — Codeliber
-- Data Analysis Fundamentals — Udacity
-- Artificial Intelligence Fundamentals — Udacity
+- Codeliber JavaScript
+- Data Analysis Fundamentals 
+- Artificial Intelligence Fundamentals 
 - AI & Digital Transformation in Government — Oxford Saïd Business School / UNESCO
 - Cisco Networking — network design, routing, switching, IP addressing, troubleshooting
 
