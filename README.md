@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muluken Assefa Teju</h1>
-<h3 align="center">Software Developer • Cybersecurity & VAPT </h3>
+<h3 align="center">Software Developer • Cybersecurity  </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=00ADD8&center=true&vCenter=true&width=650&lines=Full-stack+%2B+Mobile+Developer;Penetration+Tester+%2F+VAPT+Enthusiast;B.Sc.+IT+%E2%80%94+Rank+1%2C+Arba+Minch+University;Building+secure%2C+real-world+applications" alt="Typing SVG" />
